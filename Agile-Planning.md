@@ -6,6 +6,8 @@ We gebruiken een workspace zodat we de project backlog en de sprint backlogs apa
 
 [Trello](https://trello.com/w/examen20231)
 
+[Trello reparatie](https://trello.com/b/nMXhMrcX/project-kaiju-cgi-sprint)
+
 # Sprint Planning 
 
 ## Planning Sprint 1:
