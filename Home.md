@@ -1,11 +1,15 @@
 Welcome to the Project_Kaiju Wiki!
 
-## Team
-* Bjorn Oudkerk [Lead Dev/Scrum Master]
-* Jaimy Koster 
+## developers
+
 * Riley van Suijdam
 * Jori Kos [Notulist]
+----------------------------
+* Bjorn Oudkerk [Lead Dev/Scrum Master] (former)
+* Jaimy Koster (former)
 
+-----------------------------------
+## artist
 
 * Tijn Kroon [Lead Art]
 * Luc de Wolf [Product Owner]
