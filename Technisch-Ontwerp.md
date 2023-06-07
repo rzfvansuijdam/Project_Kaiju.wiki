@@ -1,3 +1,64 @@
+# Audio manager
+
+## Introduction
+
+The AudioManager is a component responsible for managing audio playback in a software application. It provides functionality to play, stop, and control the volume and pitch of audio clips. This document outlines the technical design of the AudioManager system.
+
+##  System Architecture
+
+The AudioManager system consists of the following components:
+
+•	AudioManager: The central component responsible for managing the audio playback.
+
+•	Sound class: A collection of audio clips organized by name for easy retrieval.
+
+•	Audio Source: The component responsible for playing the audio clips.
+
+
+### 1.1 AudioManager
+
+The AudioManager acts as a central hub for controlling the audio playback.
+
+responsibilities:
+•	Initializing the audio system.
+•	Loading and unloading audio clips.
+•	Providing methods to play, stop, and control the volume and pitch of audio clips.
+•	Managing the state of audio clips (playing, paused, stopped).
+
+### 1.2 Sound class
+
+The Sound Database is a data structure that holds references to audio clips. It maps sound names to their corresponding audio clip assets.
+
+Key features of the Sound Database include:
+
+•	Storing audio clips by name for easy retrieval.
+•	Providing methods to add, remove, and retrieve audio clips.
+•	Managing the loading and unloading of audio clips.
+
+
+
+### 1.3 Audio Source
+
+The Audio Source is a component attached to game objects that need to play audio clips. It interfaces with the underlying audio system to play the specified audio clip.
+
+
+##  example workflow
+* attach the audiomanager script to a gameobject it doesn’t matter which
+
+* the sound class should automatically be added to the gameobject
+
+* in the sound class you can add a sound and give it a name and adjust volume and pitch  
+
+* in an other script where the audio should be triggered like gunfire make a reference to the audiomanager and tell it to play the name of the audioclip
+
+
+
+##  Conclusion
+The audio manager is agood allround system to play and use audio within the game
+
+
+***
+
 # Health System
 ### Purpose
 
@@ -98,6 +159,8 @@ The health system provides a flexible and modular solution for managing health i
 
 
 
+***
+
 
 
 # Waypoint System
@@ -115,3 +178,5 @@ Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresen
 ![9079c197914f4bb93341b43c37018543920684fd](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/ffd25032-e7f4-47a5-b1ca-974f00a041a5)
 
 
+
+***
