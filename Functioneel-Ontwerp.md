@@ -1,63 +1,54 @@
 
 ## Origineel concept en inspiraties
 
-Project Kaiju, nu titelt Zeebeest, begon als een 3-speler co-op PVE spel waar je gezamenlijk een boot bemande waar bij alle drie de players een anders deel van het schip bestuurd:de stuurman, gunner en een spotlight gunner om het moster te stunnen. De spelers moeten communiceren om eerst het monster te stunnen en daarna moet de gunner met een machinegeweer het monster damagen dus communiceren tussen spelers om nuttige informatie zoals de locatie van het monster is van belang om zijn attacks te vermijden en om hem aan te vallen om het uiteindelijk te verslaan via teamwork en stratagie
+Project Kaiju, nu Zeebeest, begon als een 3-speler co-op PvE spel waar je gezamenlijk een boot bemande waar bij alle drie de spelers een ander deel van het schip bestuurd: de stuurman, gunner en een spotlight om het monster tijdelijk te verblinden. De spelers moeten communiceren om eerst het monster te verblinden en daarna moet de gunner met een machinegeweer het monster schieten dus communiceren tussen spelers om nuttige informatie zoals de locatie van het monster is van belang om zijn attacks te vermijden en om hem aan te vallen om het uiteindelijk te verslaan via teamwork en strategie.
 
 ## Pivot concept
-Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-stijl geweer aan de voorkant van een kleine boot, klein genoeg om door de kleine havens te varen waar de oktopus aanvalt. In een donkere atmosfeer vecht je met het monster groter dan leven, maak je geen zorgen, de boot houdt zijn koers. De koers volgt een pad naar het monster terwijl je ondertussen meerderen tenktakels van het monster tegenkomt die je moet verslaan voordat ze je aan vallen en als je de tentakels heb verslagen ga je door naar de haven als je niet nog een keer word tegen gehouden
+Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-stijl geweer aan de voorkant van een kleine boot, klein genoeg om door de kleine havens te varen waar de octopus aanvalt. In een donkere atmosfeer vecht je met het monster groter dan leven, maak je geen zorgen, de boot houdt zijn koers. De koers volgt een pad naar het monster terwijl je ondertussen meerderen tentakels van het monster tegenkomt die je moet verslaan voordat ze je aan vallen en als je de tentakels heb verslagen ga je door naar de haven als je niet nog een keer word tegen gehouden.
 
-## Gameplay en Doel
-Het doel van het spel is om aan het eind van het level te komen door tijdens de game tegen tentakels te vechten die je pad naar het monster versperd. De speler vaart tegen de klok met een kleine levens meter die de speler hoog moet houden met snelle reacties en snellere keuzes.
-
-
-
-## Enemy attacks
-
-Het monster heeft verschillende soorten attacks die door onderdelen van het monster word uitgevoerd de tentakel kan een sweep attack die attacks valt jouw schip aan en er komt een grote golf die de boot laat schudden waardoor het lastig word om goed te richten
-En de smash attack is de light attack van het monster die een beetje schade aan je boot doet
-
-### Het groote hoofd  heeft 4 verschillende attacks: 
-•	de roar attack stunned je character en summoned meerdere tentakels die je in een combo aanvallen,
- 
-•	de bite attack doet veel directe schade aan je boot,
-
-•	de charge attack doet weinig schade aan je boot maar je word door een wave weg ge blast waardoor je weer tentakels moet verslaan om terug naar het hoofd te gaan de charge attack, 
-
-•	De spike attack is de groote spike op de achterkant van het hoofd daat in een snelle motion naar voren gaat en een medium amount aan damage doet
-
-### De aanvallen kunnen worden gecancelled door het monster te stunnen als het begint met zijn attack
-
-•	De roar attack kan gecanceld worden door een glowing abces te schieten wanneer hij net zijn mond opent het moet snel want als hij begint met schreeuwen kan je er niet meer opschieten
-
-•	De bite attack kan je op de zelfde manier als hierboven annuleren
-
-•	De charge attack kan gecancelled door op zijn nek te schieten net voordat hij je aanvalt
-
-•	De spike attack kan gecancelled worden door op de tip van de spike te schieten voordat hij je raakt
+## Gameplay en doel
+Het doel van het spel is om aan het eind van het level te komen door tijdens de game tegen tentakels te verslaan die je pad naar het monster versperren. De speler vaart tegen de klok met een kleine levensmeter die de speler hoog moet houden met snelle reacties en snellere keuzes.
 
 
+## Aanvallen van de vijand
 
-## Player attacks
+Het monster heeft verschillende soorten aanvallen die door onderdelen van het monster word uitgevoerd de tentakel kan een sweep attack die attacks valt jouw schip aan en er komt een grote golf die de boot laat schudden waardoor het lastig word om goed te richten.
+Een smash attack is een zwakkere aanval van het monster die maar een beetje schade aan je boot doe.t
 
-De player kan 5 verschillende attacks doen waarvan 2 op de boot zelf zijn en drie zijn support attacks vanuit de main ship de je kan helpen met enemy’s stunne of veel damage te doen
+### Het grote hoofd  heeft 4 verschillende attacks: 
+* Een kreet die je karakter tijdelijk uitschakelt en gebruikt daarna meerdere tentakels om je in een combo aan te vallen.
+* Een bijtaanval die veel directe schade aan je boot doet.
+* Een charge aanval doet weinig schade aan je boot maar je word door een golf weggeduwd waardoor je weer tentakels moet verslaan om terug naar het hoofd te gaan.
+* Een stekelaanval is die een gemiddeld aantal schade doet, een grote stekel op de achterkant van het hoofd daalt in een snelle beweging naar voren.
 
-De player boot attacks
-•	De machine gun doet een medium amount of damage en kan overheaten 
+### De aanvallen kunnen worden onderbroken door het monster te verdoven als het begint met zijn attack:
 
-•	Ram attack doet nietzeveel damage als de gun maar stunned de tentakels voor een korte tijd
+* De kreet kan worden onderbroken door een gloeiende abces te schieten wanneer hij net zijn mond opent het moet snel want als hij begint met schreeuwen kan je er niet meer op schieten.
+* De bijtaanval kan je op de zelfde manier als hierboven onderbreken.
+* De charge aanval kan worden onderbroken door op zijn nek te schieten net voordat hij je aanvalt.
+* De stekelaanval kan onderbroken door op het puntje van de stekel te schieten voordat hij je raakt.
 
-De support ship attacks
+## Aanvallen van de speler
 
-•	Main gun barrage gebruikt het cannon om een redelijk amount damage te leveren in een klein gebied
+De speler kan 5 verschillende aanvallen doen waarvan 2 op de boot zelf zijn en drie zijn ondersteunende aanvallen vanuit een groter schip de je kunnen helpen met vijanden te doden of te verdoven.
 
-•	Sonar ping doet geen damage maar stuns alle enemy’s voor een lange tijd maar daarna worden de enemy’s boos en krijgen ze een boost in damage health en speed   
+De aanvallen vanuit de boot van de speler:
+* Het machinegeweer doet een gemiddeld aantal schade en kan oververhit raken.
 
-•	Missile attack is een missile die heel veel schade doet en is een insta kill voor meesten enemy’s
+* De ramaanval doet minder schaden dan het geweer maar verdoofd de tentakels voor een korte tijd.
+
+Ondersteunende aanvallen van het grotere schip:
+
+* Grote aanval van het kanon van het schip, doet redelijk veel schade in een klein gebied.
+
+* Sonar ping doet geen schade maar verdoofd alle vijanden voor een lange tijd maar daarna worden de vijanden boos en krijgen ze een boost in schade, health en snelheid.
+
+* Raketaanval is een raket die heel veel schade doet en dood meeste vijanden in één voltreffer.
 
 
 ## Interacties
 
-Hier onder kan de interacties vinden die de speler heeft met het spel, wat voornamelijk via het geweer is. 
+Hier onder kan de interacties vinden die de speler heeft met het spel, wat voornamelijk via het geweer is:
 
 ```mermaid
   flowchart TD;
@@ -72,15 +63,15 @@ Hier onder kan de interacties vinden die de speler heeft met het spel, wat voorn
       idPanLeft-->idStop;
 ```
 
-hier is de interacties met de ram attack
+Hier zijn de interacties met de ramaanval:
 
 ```mermaid
 flowchart TD
-    A(player pressed W) --> B(boat rams forward and weapon get locked)
-    B --> C(enemy is stunned)
-    C --> D(boat moves back)
-    D --> E(gun is able to shoot again)
-    E --> F(after 5 seconds the tentacles an attack again)
+    A(Player pressed W) --> B(Boat rams forward and weapon get locked)
+    B --> C(Enemy is stunned)
+    C --> D(Boat moves back)
+    D --> E(Gun is able to shoot again)
+    E --> F(After 5 seconds the tentacles an attack again)
     F --> A[Ram has a 20 second countdown]
 ```
  
