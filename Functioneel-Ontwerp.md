@@ -71,3 +71,16 @@ Hier onder kan de interacties vinden die de speler heeft met het spel, wat voorn
       idPanRight-->idStop;
       idPanLeft-->idStop;
 ```
+
+hier is de interacties met de ram attack
+
+```mermaid
+flowchart TD
+    A(player pressed W) --> B(boat rams forward and weapon get locked)
+    B --> C(enemy is stunned)
+    C --> D(boat moves back)
+    D --> E(gun is able to shoot again)
+    E --> F(after 5 seconds the tentacles an attack again)
+    F --> A[Ram has a 20 second countdown]
+```
+ 
