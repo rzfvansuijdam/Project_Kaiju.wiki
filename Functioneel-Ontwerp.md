@@ -74,4 +74,8 @@ flowchart TD
     E --> F(After 5 seconds the tentacles an attack again)
     F --> A[Ram has a 20 second countdown]
 ```
- 
+
+# Onderbouwing
+In het originele concept was het strategische aspect verwerkt in de verschillende rollen en het teamwork dat ervoor nodig was. In het nieuwe concept hebben wij het strategische aspect veranderd naar verschillende aanvallen, bijvoorbeeld een grote raket of het machinegeweer. Hierdoor moet de speler strategisch kiezen welke aanval het beste is voor de huidige situatie.
+
+De speler hoeft de boot zelf niet te bewegen, hierdoor kan de speler zich volledig focussen op de juiste aanvallen kiezen en daardoor is er een nadruk op het strategisch kiezen van de aanvallen.
