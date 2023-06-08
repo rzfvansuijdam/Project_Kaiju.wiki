@@ -1,8 +1,12 @@
 # Optimalisatieplan
 
 Door slechte communicatie tussen het development team waren we gesplitst in 2 delen en we gingen zelf apart verder werken. Jori en ik gingen we beginnen userstories uit de usertest halen ook gingen we zelf het spel testen we kwamen er achter dat in het begin van het spel we dat we door de omgeving heen gingen en dat het monster op het eind van het spel niet doodging.
+
 Na de fixes van de usertests gaan we aan de documentatie en nieuwe usertests uitvoeren.
+
 Vanuit de nieuwe usertest maken we ook nog nieuwe usertests en to-do’s aan.
+
+Uit te usertest bleken meeste naar boven gekomen issues alleen value balancing nodig te hebben
 
 
 ## Verbeterpunten op basis van de oude usertest:
