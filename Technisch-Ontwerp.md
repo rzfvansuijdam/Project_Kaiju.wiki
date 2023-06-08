@@ -52,7 +52,7 @@ The Audio Source is a component attached to game objects that need to play audio
 
 
 ##  Conclusion
-The audio manager is a good allround system to play and use audio within the game.
+The audio manager is a good allround system to play and use audio within the game it is also easily intergratable and adjustable because every sound is adjustable in volume and pitch and you can always add other variables to the class
 
 
 ***
@@ -136,7 +136,7 @@ The health system provides a framework for managing the health of players and en
 
 ### Conclusion
 
-The health system provides a flexible and modular solution for managing health in a game. It separates the logic for tracking health, applying damage.
+The health system provides a flexible and modular solution for managing health in a game. It separates the logic for tracking health, applying damage. thus keeping it seperate and organized
 
 
 
