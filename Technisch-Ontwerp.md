@@ -4,26 +4,24 @@
 
 The AudioManager is a component responsible for managing audio playback in a software application. It provides functionality to play, stop, and control the volume and pitch of audio clips. This document outlines the technical design of the AudioManager system.
 
-##  System Architecture
+##  System architecture
 
 The AudioManager system consists of the following components:
 
-•	AudioManager: The central component responsible for managing the audio playback.
-
-•	Sound class: A collection of audio clips organized by name for easy retrieval.
-
-•	Audio Source: The component responsible for playing the audio clips.
+* AudioManager: The central component responsible for managing the audio playback.
+* Sound class: A collection of audio clips organized by name for easy retrieval.
+* Audio Source: The component responsible for playing the audio clips.
 
 
 ### 1.1 AudioManager
 
 The AudioManager acts as a central hub for controlling the audio playback.
 
-responsibilities:
-•	Initializing the audio system.
-•	Loading and unloading audio clips.
-•	Providing methods to play, stop, and control the volume and pitch of audio clips.
-•	Managing the state of audio clips (playing, paused, stopped).
+Responsibilities:
+* Initializing the audio system.
+* Loading and unloading audio clips.
+* Providing methods to play, stop, and control the volume and pitch of audio clips.
+* Managing the state of audio clips (playing, paused, stopped).
 
 ### 1.2 Sound class
 
@@ -31,9 +29,9 @@ The Sound Database is a data structure that holds references to audio clips. It 
 
 Key features of the Sound Database include:
 
-•	Storing audio clips by name for easy retrieval.
-•	Providing methods to add, remove, and retrieve audio clips.
-•	Managing the loading and unloading of audio clips.
+* Storing audio clips by name for easy retrieval.
+* Providing methods to add, remove, and retrieve audio clips.
+* Managing the loading and unloading of audio clips.
 
 
 
@@ -42,19 +40,19 @@ Key features of the Sound Database include:
 The Audio Source is a component attached to game objects that need to play audio clips. It interfaces with the underlying audio system to play the specified audio clip.
 
 
-##  example workflow
-* attach the audiomanager script to a gameobject it doesn’t matter which
+##  Example workflow
+* Attach the audiomanager script to a gameobject it doesn’t matter which.
 
-* the sound class should automatically be added to the gameobject
+* The sound class should automatically be added to the gameobject.
 
-* in the sound class you can add a sound and give it a name and adjust volume and pitch  
+* In the sound class you can add a sound and give it a name and adjust volume and pitch .
 
-* in an other script where the audio should be triggered like gunfire make a reference to the audiomanager and tell it to play the name of the audioclip
+* In an other script where the audio should be triggered like gun fire make a reference to the audiomanager and tell it to play the name of the audioclip.
 
 
 
 ##  Conclusion
-The audio manager is agood allround system to play and use audio within the game
+The audio manager is a good allround system to play and use audio within the game.
 
 
 ***
@@ -67,64 +65,47 @@ The health system provides a framework for managing the health of players and en
 ### Components
 
 
-1.	PlayerHealth
+1. PlayerHealth
 
-•	Responsibilities:
+### Responsibilities:
+* Tracks the current health value of the player.
+* Provides methods to take damage and update the health value.
+* Triggers events on health changes and zero health.
 
-•	Tracks the current health value of the player.
+### Interfaces:
+* GetCurrentHealth(): Returns the current health value of the player.
 
-•	Provides methods to take damage and update the health value.
-
-•	Triggers events on health changes and zero health.
-
-
-
-•	Interfaces:
-
-•	GetCurrentHealth(): Returns the current health value of the player.
+### Events:
+* onHealthChanged(health): Event triggered when the player's health changes. Provides the updated health value.
+* onDeath(): Event triggered when the player's health reaches zero.
 
 
 
-•	Events:
+2. EnemyHealth
 
-•	onHealthChanged(health): Event triggered when the player's health changes. Provides the updated health value.
-
-•	onDeath(): Event triggered when the player's health reaches zero.
-
-
-
-2.	EnemyHealth
-
-•	Responsibilities:
-
-•	Tracks the current health value of an enemy.
-
-•	Provides methods to take damage, handle enemy death, and update the health value.
-
-•	Triggers events on health changes and enemy death.
+### Responsibilities:
+* Tracks the current health value of an enemy.
+* Provides methods to take damage, handle enemy death, and update the health value.
+* Triggers events on health changes and enemy death.
 
  
 
 
-•	Interfaces:
-
-•	GetCurrentHealth(): Returns the current health value of the enemy.
-
-
-
-•	Events:
-
-•	onHealthChanged(health): Event triggered when the enemy's health changes. Provides the updated health value.
-
-•	onDeath(): Event triggered when the enemy dies.
+### Interfaces:
+* GetCurrentHealth(): Returns the current health value of the enemy.
 
 
 
-3.	IDamage
+### Events:
+* onHealthChanged(health): Event triggered when the enemy's health changes. Provides the updated health value.
+* onDeath(): Event triggered when the enemy dies.
 
-•	Interface
 
-•	TakeDamage(Damage): this is an interface that gives the damage to both player and enemy 
+
+3. IDamage
+
+### Interface
+* TakeDamage(Damage): this is an interface that gives the damage to both player and enemy 
 
  
 
@@ -180,3 +161,25 @@ Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresen
 
 
 ***
+
+# Attack system
+### Purpose
+
+* The purpose of the Attack System is to indicate to a player where an attack will be and what area they need to avoid in order to avoid being damaged. The place and size of the attack is conveyed through the use of 2D sprites that are placed at the level where the attack is.
+
+### Components
+
+1. AttackSystem
+
+### Responsibilities:
+* Managing the Floor Marker
+* Moving the Floor Market to the appropriate position (from the store position, to the desired position, and back to the store position).
+* Applying damage.
+* Check if attack is cancelled.
+
+### Interfaces:
+* FloorMarketAttack(Vector3 spawnPosition, float timeToWait, int sprite): Performs all the aforementioned tasks.
+
+https://github.com/rzfvansuijdam/Project_Kaiju/assets/43441605/6cfbccba-959f-4839-b30a-515c206de43b
+
+Shown here: White rectangle is floor marker, black rectangle is the boat. White rectangle gets moved over to black rectangle and detects that it's a hit.
