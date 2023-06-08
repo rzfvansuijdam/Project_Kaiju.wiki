@@ -185,4 +185,4 @@ https://github.com/rzfvansuijdam/Project_Kaiju/assets/43441605/6cfbccba-959f-483
 Shown here: White rectangle is floor marker, black rectangle is the boat. White rectangle gets moved over to black rectangle and detects that it's a hit.
 
 ### Substantiation
-A Floor Marker is very easily recognisable, because of this a player will not feel like they are being attacked by nothing or an attack they couldn't have seen coming. This function is done in a coroutine in order to use the WaitForSeconds to apply the delay instead of using a float timer in the update.
+A Floor Marker is very easily recognisable, because of this a player will not feel like they are being attacked by nothing or an attack they couldn't have seen coming. This function is done in a coroutine in order to use the WaitForSeconds to apply the delay instead of using a float timer in the Update().
